@@ -1,0 +1,55 @@
+.club-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-align: center;
+  padding: 2rem 1.5rem;
+}
+
+.club-icon-container {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #f0fdfa; /* Light cyan background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.club-icon-svg {
+  color: var(--color-accent);
+}
+
+.club-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.club-name {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.club-description {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+}
+
+.club-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+  margin-bottom: 1.5rem;
+}
+
+.club-btn {
+  margin-top: auto;
+}
